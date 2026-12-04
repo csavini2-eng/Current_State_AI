@@ -1,6 +1,6 @@
 # AI use disclosure — checkpoint and final submission
 
-This disclosure reflects the recorded project conversation, the November 7 assisted prototype review, and the November 19 source-sync evidence. The author should review the description against any additional tools or prompts used outside these records.
+This disclosure describes how I used AI to develop and evaluate Weenstone, based on my project work, the November 7 assisted prototype review, and the November 19 source-sync documentation.
 
 ## Tools used
 
@@ -18,19 +18,21 @@ ChatGPT helped group revisions into clearer milestones, a visible simulated-feed
 
 | Prompt excerpt | What it produced or requested | Human judgment and revision |
 | --- | --- | --- |
-| “Replace ‘Details to be added’ ... use the existing milestone description field” and “remove sign-in barriers.” | A Replit implementation with clearer objectives and guest access; the agent reported 11 regression tests, type checks and a build passing at that stage. | Catherine noticed that video controls and handler sharing had disappeared. She required their restoration. Those earlier check reports are not treated as proof of later releases. |
-| “When a reusable path is assigned to a dog, create an independent snapshot” and “Edit for [dog name].” | A requirement for dog-specific assigned content and a separate template-editing scope. | Catherine corrected the earlier design, which separated path edits but did not adequately distinguish two dogs using the same path. A later browser check confirmed different cues for Scout and Raya. |
-| “The current buttons compete too much” and “skill name ... status badge ... one main action.” | A quieter card with status near the name, one progress action and a More menu; branding and sharing requirements were consolidated into the implementation prompt. | Catherine kept the existing overall look and the exact View instructions label, rather than accepting a broader redesign or renamed action. |
+| “Replace ‘Details to be added’ ... use the existing milestone description field” and “remove sign-in barriers.” | A Replit implementation with clearer objectives and guest access; the agent reported 11 regression tests, type checks and a build passing at that stage. | I noticed that video controls and handler sharing had disappeared, so I asked for them to be restored. Those earlier check reports are not treated as proof of later releases. |
+| “When a reusable path is assigned to a dog, create an independent snapshot” and “Edit for [dog name].” | A requirement for dog-specific assigned content and a separate template-editing scope. | I corrected the earlier design because it did not clearly distinguish two dogs using the same reusable path. A later browser check confirmed different cues for Scout and Raya. |
+| “The current buttons compete too much” and “skill name ... status badge ... one main action.” | A quieter card with status near the name, one progress action and a More menu; branding and sharing requirements were consolidated into the implementation prompt. | I chose to keep the existing overall look and the exact View instructions label, instead of accepting a broader redesign or renaming the action. |
 
 ## Human judgment
 
-Catherine challenged changes that made testing easier at the expense of the central product experience: hiding videos and removing sharing were corrected. She also required per-dog customization, reduced the competing buttons, kept the View instructions wording, selected supplied footage, and requested use of the real Raya photograph. The project did not adopt the first AI proposal unchanged.
+I did not accept every suggestion AI made. Some changes simplified the app for testing but removed features that were important to my original idea, especially videos and the ability to share training instructions with handlers. I reviewed those changes, explained why the features mattered, and asked for them to be restored.
+
+I also pushed for each dog to have its own version of a training path, so changing a command for one dog would not accidentally change it for another. On the design side, I felt there were too many competing buttons, so I asked for a clearer layout with one main action. I kept the **View instructions** wording because I thought it was easier for users to understand. I also chose the training footage and asked to use a portrait based on Raya's actual photo rather than an unrelated dog. These decisions reminded me that AI could help me build and iterate, but I still needed to decide whether its suggestions made sense for the people using the product.
 
 ## Verification
 
-The November 7 assisted browser walkthrough checked dog creation, empty-name validation, assignment, progress persistence, sample-note editing and persistence, two-dog customization, feedback dismissal, handler-link opening and revocation. These actual observations are documented in revision.md.
+With ChatGPT's assistance, I reviewed the live prototype on November 7 using sample data. We checked whether I could create a dog, whether the form rejected an empty name, whether assigning a training path and updating progress worked after refreshing, and whether a reviewed sample-feedback note could be saved. We also checked that changing a command for one dog did not change another dog's instructions, and that I could dismiss the simulated feedback without automatically completing the skill. I tested creating, opening, and revoking a handler link in the reviewed browser session. I recorded the results in [revision.md](revision.md).
 
-The personal-video picker could not be completed by the browser tool, so upload, arbitrary personal-recording feedback and trainer-side receipt remain unverified by that walkthrough. The revised source was synced November 19 at [2d870ae](https://github.com/csavini2-eng/Current_State_AI/commit/2d870aefc60a5500d9d99595788ffce12dedadfe); repository inspection confirmed the updated source and assets and preservation of the submission documents. Replit reported passing type checks, 27 regression tests and frontend/API builds for that merge. Those checks were not independently rerun in this review and do not replace an end-to-end handler submission test. Earlier build reports belong to earlier versions.
+There were also things I could not fully verify. The browser tool could not complete the personal-video selection step, so I cannot claim that uploading a personal video, generating feedback from it, or receiving the submission on the trainer's side worked end to end. On November 19, the revised source was merged into GitHub at [2d870ae](https://github.com/csavini2-eng/Current_State_AI/commit/2d870aefc60a5500d9d99595788ffce12dedadfe). Replit reported passing type checks, 27 regression tests, and frontend/API builds, but I did not independently rerun those checks. I am treating the browser observations, code inspection, and Replit's reported checks as different kinds of evidence rather than claiming that everything was fully tested.
 
 ## AI inside the product
 
@@ -48,4 +50,4 @@ The personal-video picker could not be completed by the browser tool, so upload,
 
 ## Final submission assistance — December 3, 2026
 
-ChatGPT was also used to organize and draft `prd-final.md` and `implementation-ethics.md`, synthesize the existing checkpoint test/feedback evidence, check the public README and slide language, and propose a one-minute pitch. The product claims, test findings, and uncertainties were grounded in the existing repository documentation; no new user research, real AI model evaluation, or training outcome was created for these final write-ups. Catherine is responsible for reviewing the final prose, checking that it matches her own work and voice, and completing the presentation and Canvas submission.
+I also used ChatGPT to help me organize and draft `prd-final.md` and `implementation-ethics.md`, summarize my existing checkpoint tests and peer feedback, review the README and slide wording, and develop my one-minute pitch. I used the evidence already documented in my repository; I did not conduct new user research or evaluate a live AI model for these final documents. I reviewed the writing to make sure it represented the decisions I made and did not overstate what my prototype could do.
