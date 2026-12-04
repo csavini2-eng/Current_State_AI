@@ -6,7 +6,7 @@
 - **[Implementation and Ethics Reflection](implementation-ethics.md)** — product judgment, AI-assisted building, risks, safeguards, two course concepts and entrepreneurial learning.
 - **[Checkpoint evaluation, peer feedback, and before/after comparison](revision.md)** — five recorded functional/safeguard tests plus supplemental handler-link checks.
 - **[AI-use disclosure](ai-use-disclosure.md)** — development tools, simulations, verification and final-document assistance.
-- **[Demo video on Google Drive](https://drive.google.com/file/d/1DPQXHsJ1sobgcabI_27ognZXAfjHWPTW/view?usp=sharing)** — same video must be uploaded directly to final Canvas assignment.
+- **[Demo video on Google Drive](https://drive.google.com/file/d/1qRRX1eYDzAB0TFXlJfNLUPwfD8HdkvRJ/view)** — same video must be uploaded directly to final Canvas assignment.
 - **[Class presentation deck](https://docs.google.com/presentation/d/1YesO2X2WDcXVxNWJ7is9wR9YFHJX4QGlXnkLyWfdr_8/edit)** — Catherine Savini's Weenstone slide is already included.
 
 **Final demo access:** Open the [guest prototype](https://good-boy-dog-training-platform.replit.app/), use **Raya** or a synthetic sample dog, assign **Foundation Skills**, open **Sit → View instructions**, and try the optional **bundled Sit example**. Its feedback is **prepared/simulated, not live video interpretation**. Creating a handler link saves a shared assignment copy; make changes to that copy explicitly with **Update shared assignment**. Use sample data only.
@@ -48,6 +48,6 @@ Replit reported passing type checks, 27 regression tests, and frontend/API build
 
 ## Demo Video
 
-[Watch the Weenstone draft demo](https://drive.google.com/file/d/1DPQXHsJ1sobgcabI_27ognZXAfjHWPTW/view?usp=sharing)
+[Watch the Weenstone draft demo](https://drive.google.com/file/d/1qRRX1eYDzAB0TFXlJfNLUPwfD8HdkvRJ/view)
 
 Google Drive access for Emelia Hughes and Samuel Huang was confirmed on November 19, 2026. The same video file must also be uploaded directly to Canvas alongside the repository URL; the Drive link alone does not complete the Canvas submission.
