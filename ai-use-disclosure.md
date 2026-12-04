@@ -1,6 +1,6 @@
-# Draft AI use disclosure
+# AI use disclosure — checkpoint and final submission
 
-This draft reflects the recorded project conversation and the November 7 prototype review. Catherine should review the wording against her own work and add any other tools or prompts used outside that conversation before submission.
+This disclosure reflects the recorded project conversation, the November 7 assisted prototype review, and the November 19 source-sync evidence. The author should review the description against any additional tools or prompts used outside these records.
 
 ## Tools used
 
@@ -45,3 +45,7 @@ The personal-video picker could not be completed by the browser tool, so upload,
 **Value being tested:** whether feedback in the context of the shared plan is understandable and helps users choose a useful next action. The current tests do not establish model accuracy, faster dog learning or professional readiness.
 
 **Human control:** notes do not automatically change milestone status. Trainers define the plan, and the user records completion separately.
+
+## Final submission assistance — December 3, 2026
+
+ChatGPT was also used to organize and draft `prd-final.md` and `implementation-ethics.md`, synthesize the existing checkpoint test/feedback evidence, check the public README and slide language, and propose a one-minute pitch. The product claims, test findings, and uncertainties were grounded in the existing repository documentation; no new user research, real AI model evaluation, or training outcome was created for these final write-ups. Catherine is responsible for reviewing the final prose, checking that it matches her own work and voice, and completing the presentation and Canvas submission.
