@@ -1,5 +1,19 @@
 # Weenstone
 
+## Final project — December 3, 2026
+
+- **[Final Product Requirements Document](prd-final.md)** — submitted product, feature status, AI role, evidence and next priorities.
+- **[Implementation and Ethics Reflection](implementation-ethics.md)** — product judgment, AI-assisted building, risks, safeguards, two course concepts and entrepreneurial learning.
+- **[Checkpoint evaluation, peer feedback, and before/after comparison](revision.md)** — five recorded functional/safeguard tests plus supplemental handler-link checks.
+- **[AI-use disclosure](ai-use-disclosure.md)** — development tools, simulations, verification and final-document assistance.
+- **[Demo video on Google Drive](https://drive.google.com/file/d/1DPQXHsJ1sobgcabI_27ognZXAfjHWPTW/view?usp=sharing)** — same video must be uploaded directly to final Canvas assignment.
+- **[Class presentation deck](https://docs.google.com/presentation/d/1YesO2X2WDcXVxNWJ7is9wR9YFHJX4QGlXnkLyWfdr_8/edit)** — Catherine Savini's Weenstone slide is already included.
+
+**Final demo access:** Open the [guest prototype](https://good-boy-dog-training-platform.replit.app/), use **Raya** or a synthetic sample dog, assign **Foundation Skills**, open **Sit → View instructions**, and try the optional **bundled Sit example**. Its feedback is **prepared/simulated, not live video interpretation**. Creating a handler link saves a shared assignment copy; make changes to that copy explicitly with **Update shared assignment**. Use sample data only.
+
+**Evidence boundaries:** The five-case assisted browser evaluation was performed November 7, 2026, and a source/assets merge was verified November 19. Replit reported 27 regression tests at the merge. Personal-video submission and trainer receipt were not verified end-to-end in the documented browser review. The final documents do not claim AI model accuracy or improved training outcomes.
+
+
 Weenstone helps trainers and handlers follow the same dog-specific training plan, record practice, and understand progress. It is designed for trainers coordinating with handlers of working or service dogs in training.
 
 **Submission status:** revised source/assets, documentation and demo video link are in GitHub. Source synchronization was verified November 19, 2026. Remaining checks and Canvas submission are listed in the [checklist](submission-checklist.md).
